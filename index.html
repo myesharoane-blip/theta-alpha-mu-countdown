@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Theta Alpha Mu Prominent Probate Countdown</title>
+  <meta name="description" content="Live countdown to Theta Alpha Mu Prominent Probate.">
+  <style>
+    body {font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#FF7F50,#0047AB);color:#E5E4E2;text-align:center;display:flex;flex-direction:column;justify-content:center;align-items:center;height:100vh;margin:0;}
+    h1 {font-size:2.5rem;letter-spacing:1px;margin-bottom:20px;}
+    #countdown {font-size:2rem;background:rgba(229,228,226,.15);padding:20px 40px;border-radius:20px;box-shadow:0 4px 12px rgba(0,0,0,.3);}
+    .footer {margin-top:30px;font-size:1rem;opacity:.9;}
+    noscript {margin-top:20px;font-size:1rem;background:rgba(0,0,0,.3);padding:10px 16px;border-radius:10px;display:inline-block;}
+  </style>
+</head>
+<body>
+  <h1>🔥 Countdown to Theta Alpha Mu Prominent Probate 🔥</h1>
+  <div id="countdown" aria-live="polite" role="status">Loading…</div>
+  <div class="footer">November 15, 2025 • 2024 hrs (8:24 PM)</div>
+  <noscript>This countdown requires JavaScript. Please enable it to view the timer.</noscript>
+
+  <script>
+    // Countdown to Nov 15, 2025 at 8:24 PM Eastern (EST=UTC-5) -> 2025-11-16T01:24:00Z
+    const TARGET_MS = Date.UTC(2025, 10, 16, 1, 24, 0); // 0-based month
+    const pad = n => String(n).padStart(2,'0');
+
+    function render(){
+      const el = document.getElementById('countdown');
+      const now = Date.now();
+      let diff = TARGET_MS - now;
+
+      if (diff <= 0) {
+        el.textContent = "🔥 It's Probate Time! 🔥";
+        document.title = "It's Probate Time!";
+        return;
+      }
+
+      const d = Math.floor(diff / 86400000); diff -= d * 86400000;
+      const h = Math.floor(diff / 3600000);  diff -= h * 3600000;
+      const m = Math.floor(diff / 60000);    diff -= m * 60000;
+      const s = Math.floor(diff / 1000);
+
+      const text = `${d}d ${pad(h)}h ${pad(m)}m ${pad(s)}s`;
+      el.textContent = text;
+      document.title = `⏳ ${text} . Theta Alpha Mu`;
+    }
+
+    render();
+    setInterval(render, 1000);
+  </script>
+</body>
+</html>
